@@ -1,7 +1,9 @@
-body, textarea, button { font-family: sans-serif; }
+body, textarea, button {
+	font-family: sans-serif;
+}
 
 textarea {
-  box-sizing: border-box;
-  max-width: 100%;
-  max-height: clamp(120px, 50vw, 55vh);
+	box-sizing: border-box;
+	max-width: 100%;
+	max-height: clamp(120px, 50vw, 55vh);
 }
